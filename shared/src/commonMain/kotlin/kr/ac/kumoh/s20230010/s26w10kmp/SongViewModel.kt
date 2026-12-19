@@ -1,7 +1,9 @@
 package kr.ac.kumoh.s20230010.s26w10kmp
 import androidx.lifecycle.ViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
-import kotlinx.coroutines.flow.asStateFlowdata class Song (
+import kotlinx.coroutines.flow.asStateFlow
+
+data class Song (
     val id: Long,
     val title: String)
 class SongViewModel : ViewModel() {

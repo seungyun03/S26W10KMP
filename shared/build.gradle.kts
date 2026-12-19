@@ -5,7 +5,7 @@ plugins {
     id("org.jetbrains.kotlin.plugin.compose")
 }
 kotlin {
-    androidTarget()
+    androidTarget { compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17) } }
     jvm("desktop")
     iosArm64().binaries.framework { baseName = "Shared"; isStatic = true }
     iosSimulatorArm64().binaries.framework { baseName = "Shared"; isStatic = true }
@@ -25,4 +25,4 @@ android { namespace = "kr.ac.kumoh.s20230010.s26w10kmp.shared"; compileSdk = 35
     defaultConfig { minSdk = 24 }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
 }
-kotlin.jvmToolchain(17)
+kotlin.jvmToolchain(21)
